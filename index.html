@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freuds Jahrhundertirrtum</title>
+<meta name="description" content="Freuds Jahrhundertirrtum – ein Roman über Sigmund Freud an der Salpêtrière, Paris 1885/86. Von Jan Sneyd.">
+<meta property="og:title" content="Freuds Jahrhundertirrtum">
+<meta property="og:description" content="Paris, Oktober 1885. Ein Roman über Freud, Charcot und die Bilder der Hysterie.">
+<meta property="og:image" content="https://sneyd.ch/img/lecon.jpg">
+<meta property="og:url" content="https://sneyd.ch/">
+<meta name="theme-color" content="#0b0909">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0909'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' fill='%23e9e1d5' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&display=swap" rel="stylesheet">
+<style>
+/* VOICE: leise, unheimlich, filmisch – ein Vorspann, kein Prospekt
+   IDEA: die Website als Film in Szenen, mit Zwischentiteln, Filmstreifen und Abspann
+   PICTURE: Bilder aus dem Roman randlos, dunkel abgeblendet; Kamera fährt langsam heran
+   COLOUR and TYPE: Nachtschwarz, Knochenweiss, ein Ochsenblutrot; Cormorant Garamond + Source Serif 4 light
+   LAYOUT: bildschirmhohe Szenen, Text in den dunklen Ecken; Abspann zentriert */
+:root{color-scheme:dark;--bg:#0b0909;--ink:#e9e1d5;--mute:#9c9186;--red:#c8414c;--line:#2a2421}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 18px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+p{margin:0 0 1em;max-width:60ch}a{color:inherit}
+.when{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(20px,2vw,24px);color:var(--red);margin-bottom:.6em}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:50;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity 1.6s ease,transform 1.6s ease}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<style>
+.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding:14px max(4vw,16px);background:linear-gradient(#0b0909cc,transparent)}
+.top b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:20px;margin-right:auto}
+.top a{text-decoration:none;font-size:15px;color:#cfc5b8;padding:10px 0}
+.top a:hover,.top a:focus-visible{color:#fff}
+@media(max-width:620px){.top nav{display:none}}
+.open{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;align-items:end}
+.open img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.45) brightness(.62) contrast(1.05);animation:push 26s ease-out both}
+.open::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,transparent 30%,#0b0909 92%),linear-gradient(transparent 45%,#0b0909 100%)}
+@keyframes push{from{transform:scale(1.14)}to{transform:scale(1)}}
+.open .t{position:relative;z-index:2;padding:0 max(6vw,18px) clamp(48px,10vh,110px);max-width:1240px}
+.open h1{font-size:clamp(52px,9vw,128px);letter-spacing:-.01em;animation:fade 3s 1.2s both}
+.open .when{animation:fade 2.4s .3s both}
+.open .sub{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,2.6vw,32px);color:#cfc5b8;margin-top:.4em;animation:fade 3s 2.6s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.cue{position:absolute;z-index:2;right:max(6vw,18px);bottom:clamp(48px,10vh,110px);font-size:14px;color:var(--mute);text-decoration:none;animation:fade 2s 4s both}
+</style>
+<header class="top"><b>Freuds Jahrhundertirrtum</b><nav><a href="#paris">Paris</a> · <a href="#salpetriere">Salpêtrière</a> · <a href="#bilder">Die Bilder</a> · <a href="#frage">Die Frage</a> · <a href="leseprobe.html">Leseprobe</a> · <a href="#abspann">Abspann</a></nav></header>
+
+<section class="open" aria-label="Vorspann">
+  <img src="img/pluie.jpg" alt="Jean Béraud: Boulevard Poissonnière im Regen, um 1880">
+  <div class="t">
+    <p class="when">Paris, Oktober 1885</p>
+    <h1>Freuds Jahrhundert&shy;irrtum</h1>
+    <p class="sub">Ein Roman</p>
+  </div>
+  <a class="cue" href="#paris">Weiter ↓</a>
+</section>
+
+<style>
+.scene{position:relative;min-height:100svh;display:grid;overflow:hidden}
+.scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene .t{position:relative;z-index:2;align-self:center;padding:clamp(80px,12vh,140px) max(6vw,18px);max-width:720px}
+.scene h2{font-size:clamp(38px,5.4vw,72px);margin-bottom:.5em}
+.scene p{font-size:clamp(18px,1.5vw,20px)}
+.cap{position:absolute;z-index:2;right:max(4vw,16px);bottom:18px;font-size:13px;color:var(--mute);font-style:italic;max-width:46ch;text-align:right}
+.s-left::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0909 8%,#0b0909d9 38%,transparent 78%)}
+.s-right .t{justify-self:end}
+.s-right::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,#0b0909 8%,#0b0909d9 38%,transparent 78%)}
+.dim{filter:saturate(.5) brightness(.75)}
+@media(max-width:760px){.s-left::after,.s-right::after{background:linear-gradient(#0b090966,#0b0909e6 60%)}.scene .t{align-self:end;padding-bottom:12px}.cap{position:relative;right:auto;bottom:auto;text-align:left;padding:0 18px 28px;margin:0}}
+</style>
+<section class="scene s-left" id="paris">
+  <img class="dim" src="img/caillebotte.jpg" alt="Gustave Caillebotte: Pariser Strasse, Regenwetter, 1877" loading="lazy">
+  <div class="t rv">
+    <p class="when">Ein Stipendiat aus Wien</p>
+    <h2>Er ist neunundzwanzig, verlobt und fast mittellos.</h2>
+    <p>Sigmund Freud kommt mit dem Nachtzug, mit einem Koffer voller Bücher und einem Empfehlungsschreiben. Paris ist laut, nass, vornehm und gleichgültig. Er schreibt Briefe nach Hause, zählt die Francs und wartet auf den einen Mann, dessentwegen er gekommen ist.</p>
+  </div>
+  <p class="cap">Gustave Caillebotte, Rue de Paris, temps de pluie, 1877</p>
+</section>
+
+<section class="scene s-right" id="salpetriere">
+  <img class="dim" src="img/lecon.jpg" alt="André Brouillet: Une leçon clinique à la Salpêtrière, 1887" loading="lazy">
+  <div class="t rv">
+    <p class="when">Hôpital de la Salpêtrière</p>
+    <h2>Eine Stadt aus Stein, bewohnt von Tausenden Frauen.</h2>
+    <p>Hier regiert Jean-Martin Charcot, der «Napoleon der Neurosen». Vor vollen Rängen zeigt er, was bis dahin niemand zu ordnen wusste: Anfälle, Starre, Schlaf, Ekstase. Eine Patientin sinkt in die Arme seines Assistenten. Die Zuschauer schreiben mit.</p>
+    <p>Ist es Medizin? Ist es Theater? An der Salpêtrière ist das noch keine Frage.</p>
+  </div>
+  <p class="cap">André Brouillet, Une leçon clinique à la Salpêtrière, 1887</p>
+</section>
+
+<style>
+.title-card{min-height:70svh;display:grid;place-items:center;text-align:center;padding:80px max(6vw,18px)}
+.title-card p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(30px,4.4vw,58px);line-height:1.15;max-width:22ch;margin:0 auto;text-wrap:balance}
+.title-card .lp{display:inline-flex;align-items:center;min-height:48px;margin-top:40px;padding:0 26px;border:1px solid var(--red);text-decoration:none;font-size:16px}.title-card .lp:hover,.title-card .lp:focus-visible{background:var(--red);color:#fff}
+.title-card small{display:block;font:300 15px "Source Serif 4",serif;color:var(--mute);margin-top:22px;font-style:normal}
+</style>
+<section class="title-card"><p class="rv">Man sah ihnen zu. Man zeichnete sie. Man fotografierte sie.</p></section>
+
+<style>
+#bilder{padding:0 0 clamp(60px,10vh,120px)}
+.strip{background:#050404;padding:26px 0;position:relative;overflow-x:auto;scroll-snap-type:x mandatory}
+.strip::before,.strip::after{content:"";position:absolute;left:0;right:0;height:12px;background:repeating-linear-gradient(90deg,transparent 0 14px,#2a2421 14px 26px)}
+.strip::before{top:7px}.strip::after{bottom:7px}
+.strip img{display:block;height:min(62vh,560px);width:auto;max-width:none;margin:0 auto;filter:sepia(.25) brightness(.9) contrast(1.08);scroll-snap-align:center}
+.strip-txt{max-width:1240px;margin:0 auto;padding:36px max(6vw,18px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,64px)}
+.strip-txt h2{font-size:clamp(34px,4.4vw,56px)}
+@media(max-width:760px){.strip-txt{grid-template-columns:1fr}.strip img{height:52vh}}
+</style>
+<section id="bilder">
+  <div class="strip" tabindex="0" aria-label="Filmstreifen, seitlich scrollbar"><img src="img/londe12.jpg" alt="Albert Londe: Hysterischer Anfall in zwölf Aufnahmen, Salpêtrière 1885" loading="lazy"></div>
+  <div class="strip-txt rv">
+    <h2>Die Kamera lernt das Fürchten.</h2>
+    <div>
+      <p>Im Fotoatelier der Salpêtrière hält Albert Londe den Anfall Bild für Bild fest, schneller, als das Auge folgen kann. Was gestern ein Schrei war, ist heute eine Tafel, morgen ein Lehrbuch. Die Krankheit bekommt eine Choreografie.</p>
+      <p style="font-size:14px;color:var(--mute);font-style:italic">Albert Londe, Attaque hystérique, zwölf Aufnahmen, 1885</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.acts{max-width:1240px;margin:0 auto;padding:0 max(6vw,18px) clamp(60px,10vh,120px)}
+.acts h2{font-size:clamp(34px,4.4vw,56px);margin-bottom:.4em}
+.acts>p{color:#cfc5b8}
+.reel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);margin-top:36px}
+.reel figure{margin:0}
+.reel .f{aspect-ratio:3/4;overflow:hidden;background:#050404}
+.reel img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.85);transition:filter 1.2s ease,transform 6s ease}
+.reel figure:hover img{filter:grayscale(.2) contrast(1.05) brightness(1);transform:scale(1.04)}
+.reel figcaption{margin-top:12px;font-size:15px;line-height:1.4}
+.reel figcaption i{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--ink)}
+.reel figcaption span{color:var(--mute);font-size:13px}
+@media(max-width:980px){.reel{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.reel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="acts" aria-labelledby="akte">
+  <h2 id="akte" class="rv">Die Grande Hystérie, in Akten.</h2>
+  <p class="rv">Paul Richer, Arzt und Zeichner, ordnet den grossen Anfall in Perioden – so genau wie ein Bühnenbuch. Jede Pose hat ihren Namen, jede Phase ihre Tafel.</p>
+  <div class="reel" id="reel"></div>
+</section>
+
+<section class="scene s-left">
+  <img class="dim" src="img/richer.jpg" alt="Paul Richer: Synoptische Tafel des grossen hysterischen Anfalls" loading="lazy" style="filter:invert(1) sepia(.35) brightness(.55) contrast(1.2)">
+  <div class="t rv">
+    <p class="when">Das Schema</p>
+    <h2>Vier Perioden. Dutzende Haltungen. Ein einziges Bild der Krankheit.</h2>
+    <p>Wer dieses Schema einmal gesehen hat, erkennt es überall wieder. Das ist seine Kraft. Und vielleicht sein Fehler.</p>
+  </div>
+  <p class="cap">Paul Richer, Études cliniques sur la grande hystérie, 1881/1885</p>
+</section>
+
+<section class="scene s-right" id="frage">
+  <img class="dim" src="img/callot.jpg" alt="Jacques Callot: Exorzismus einer Besessenen" loading="lazy" style="object-position:50% 30%">
+  <div class="t rv">
+    <p class="when">Hysterie als Frage im Tempel</p>
+    <h2>Früher nannte man es Besessenheit.</h2>
+    <p>Charcot sucht die Hysterie in alten Gemälden und Stichen: in Heiligen, Dämonen, Exorzismen. Für ihn ist die Krankheit so alt wie die Kunst. Sie hat nur endlich ihren Arzt gefunden.</p>
+    <p>Alle schauen hin. Und gerade deshalb sieht niemand, was vor Augen liegt.</p>
+  </div>
+  <p class="cap">Jacques Callot, Exorzismus, 17. Jahrhundert</p>
+</section>
+
+<section class="scene s-left">
+  <img class="dim" src="img/vangogh.jpg" alt="Vincent van Gogh: Blick auf Paris vom Montmartre, 1886" loading="lazy">
+  <div class="t rv">
+    <p class="when">Montmartre, Februar 1886</p>
+    <h2>Ein letzter Blick über die Stadt.</h2>
+    <p>Freud reist ab, mit Charcots Werk im Gepäck, das er übersetzen wird, und mit einer Idee, die das Jahrhundert verändern soll. Was er auf dem Hügel zurücklässt, wird erst Jahrzehnte später jemand wiederfinden.</p>
+  </div>
+  <p class="cap">Vincent van Gogh, Blick auf Paris vom Montmartre, 1886</p>
+</section>
+
+<section class="title-card" style="min-height:90svh"><div><p class="rv">Vierzig Jahre später fährt ein Zug nach Innsbruck.<br>Und eine Frage fährt mit.</p><a class="lp rv" href="leseprobe.html">Leseprobe: Der Weg zur Salpêtrière →</a></div></section>
+
+<style>
+.credits{border-top:1px solid var(--line);padding:clamp(70px,12vh,140px) max(6vw,18px) 60px;text-align:center}
+.credits h2{font-size:clamp(40px,6vw,80px);margin-bottom:.2em}
+.credits .sub{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;color:#cfc5b8;margin:0 auto 3em}
+.roll{max-width:640px;margin:0 auto;display:grid;gap:4px}
+.roll div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;font-size:15px;line-height:1.5;padding:6px 0}
+.roll dt{text-align:right;color:var(--mute)}.roll dd{margin:0;text-align:left}
+.roll h3{font-size:22px;margin:2.2em 0 .6em;color:var(--red);font-style:italic}
+.contact{margin:3.5em auto 0;max-width:520px;color:#cfc5b8;font-size:16px}
+.fine{margin-top:4em;font-size:13px;color:var(--mute)}
+@media(max-width:520px){.roll div{grid-template-columns:1fr;gap:0;text-align:center}.roll dt,.roll dd{text-align:center}}
+</style>
+<section class="credits" id="abspann">
+  <h2 class="rv">Freuds Jahrhundertirrtum</h2>
+  <p class="sub rv">Roman in Arbeit</p>
+  <dl class="roll" id="roll"></dl>
+  <p class="contact">Ein Roman von Jan Sneyd · Bern</p>
+  <p class="fine">© 2026 Jan Sneyd · Diese Website setzt keine Cookies und speichert keine Daten. Die Schriften werden über Google Fonts geladen.</p>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const reel=[
+ ['contracture_c','Starre','Hystéro-épilepsie, Contracture, Pl. XXX','Iconographie photographique de la Salpêtrière'],
+ ['clown_c','Grosse Bewegungen','Phase des grands mouvements','Paul Richer, 1881'],
+ ['arc','Arc de cercle','Phase des contorsions','Paul Richer, 1881'],
+ ['salpetriere_c','Haltung','Hystéro-épilepsie, Pl. XXIX','Iconographie photographique de la Salpêtrière'],
+ ['sommeil_c','Schlaf','Attaque de sommeil hystérique','Nouvelle Iconographie de la Salpêtrière']
+];
+document.getElementById('reel').innerHTML=reel.map(([f,t,s,src])=>`<figure class="rv"><div class="f"><img src="img/${esc(f)}.jpg" alt="${esc(s)}" loading="lazy"></div><figcaption><i>${esc(t)}</i>${esc(s)}<br><span>${esc(src)}</span></figcaption></figure>`).join('');
+
+const roll=[
+ ['Bilder',null],
+ ['Vorspann','Jean Béraud, Le boulevard Poissonnière sous la pluie, um 1880'],
+ ['Paris','Gustave Caillebotte, Rue de Paris, temps de pluie, 1877'],
+ ['Salpêtrière','André Brouillet, Une leçon clinique à la Salpêtrière, 1887'],
+ ['Filmstreifen','Albert Londe, Salpêtrière, 1885'],
+ ['Tafeln','Bourneville und Régnard, Iconographie photographique de la Salpêtrière'],
+ ['','Paul Richer, Études cliniques sur la grande hystérie'],
+ ['','Wellcome Collection, CC BY 4.0'],
+ ['Besessenheit','Jacques Callot'],
+ ['Montmartre','Vincent van Gogh, Vue de Paris depuis Montmartre, 1886'],
+ ['Schauplätze',null],
+ ['','Salpêtrière · Fotoklinik Albert Londes · Charcots Salon · Montmartre · Orient-Express · Innsbruck'],
+ ['Mit',null],
+ ['','Sigmund Freud · Jean-Martin Charcot · Joseph Babinski · Paul Richer · Gilles de la Tourette · Albert Londe · Blanche Wittmann · Alphonse Daudet · Sarah Bernhardt']
+];
+document.getElementById('roll').innerHTML=roll.map(([a,b])=>b===null?`<h3>${esc(a)}</h3>`:`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('');
+
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}},{threshold:.18});
+ els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('on'));
+}
+</script>
+</body>
+</html>

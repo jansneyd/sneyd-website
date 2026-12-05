@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leseprobe – Freuds Jahrhundertirrtum</title>
+<meta name="description" content="Leseprobe aus «Freuds Jahrhundertirrtum» von Jan Sneyd: Freuds Weg durch Paris zur Salpêtrière, Oktober 1885.">
+<meta name="theme-color" content="#0b0909">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0909'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' fill='%23e9e1d5' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Parisienne&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&display=swap" rel="stylesheet">
+<style>
+/* VOICE: der Roman selbst spricht – gekürzt, nie umgeschrieben; leise, genau, unheimlich
+   IDEA: Freuds Brief an Martha mit dem eingezeichneten Weg – «die punktierte Linie zeigt den Weg»
+   PICTURE: eine rote punktierte Route führt durch die Seite, Station für Station; die Farbe der Bilder schwindet, je näher die Salpêtrière kommt
+   COLOUR and TYPE: Nachtschwarz, Knochenweiss, Ochsenblut; Briefe auf Papier in Parisienne; Cormorant Garamond + Source Serif 4
+   LAYOUT: Route links (mobil) bzw. Mitte; Bild und Text wechseln die Seiten */
+:root{color-scheme:dark;--bg:#0b0909;--ink:#e9e1d5;--mute:#9c9186;--red:#c8414c;--paper:#ece3d2;--pink:#2a2421}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 19px/1.7 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+p{margin:0 0 .9em}a{color:inherit}
+.cut{color:var(--mute);font-size:.85em;letter-spacing:.05em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px 24px;align-items:center;padding:14px max(4vw,16px);background:linear-gradient(#0b0909dd,transparent)}
+.top a{text-decoration:none;font-size:15px;color:#cfc5b8;padding:10px 0}
+.top b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:20px;margin-right:auto}
+.head{position:relative;min-height:92svh;display:grid;align-items:end;overflow:hidden}
+.head img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.5) saturate(.6) brightness(.38) contrast(1.15)}
+.head::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,transparent 20%,#0b0909 88%),linear-gradient(transparent 50%,#0b0909)}
+.head .t{position:relative;z-index:2;padding:0 max(6vw,18px) clamp(48px,9vh,100px);max-width:980px}
+.head .k{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(20px,2vw,24px);color:var(--red);margin-bottom:.5em}
+.head h1{font-size:clamp(46px,7.5vw,104px)}
+.head p.s{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(21px,2.4vw,30px);color:#cfc5b8;margin-top:.5em;max-width:34ch}
+.head svg{position:absolute;z-index:1;inset:0;width:100%;height:100%;pointer-events:none}
+</style>
+<header class="top"><b>Freuds Jahrhundertirrtum</b><a href="index.html">← Zur Startseite</a></header>
+<section class="head">
+  <img src="img/plan_c.jpg" alt="Nouveau Plan de Paris, 1885">
+  <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M58 8 C 55 22, 46 30, 48 44 S 40 62, 52 74 S 66 86, 70 98" fill="none" stroke="#c8414c" stroke-width=".35" vector-effect="non-scaling-stroke" style="stroke-width:2.5px;stroke-dasharray:2 7"/></svg>
+  <div class="t">
+    <p class="k">Leseprobe</p>
+    <h1>Der Weg zur Salpêtrière</h1>
+    <p class="s">Paris, Oktober 1885. Fünfzehn Stationen aus dem Anfang des Romans – gekürzt, aber Wort für Wort.</p>
+  </div>
+</section>
+
+<style>
+.route{position:relative;max-width:1180px;margin:0 auto;padding:40px max(5vw,16px) 40px}
+.route::before,.route .ink{content:"";position:absolute;top:0;bottom:0;left:calc(max(5vw,16px) + 7px);width:0;border-left:2px dotted #5a2a2f}
+.route .ink{border-left:2px dotted var(--red);bottom:auto;height:0}
+.st{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(48px,9vh,110px) 0 clamp(48px,9vh,110px) 44px}
+.st::before{content:"";position:absolute;left:0;top:clamp(54px,9.5vh,116px);width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--red)}
+.st .where{position:absolute;left:44px;top:clamp(48px,9vh,110px);transform:translateY(-110%);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px;color:var(--red)}
+.st .where span{color:var(--mute);font-style:normal;font-family:"Source Serif 4",serif;font-size:13px;margin-left:10px}
+.st figure{margin:0}
+.st figure img{display:block;width:100%;height:auto;max-height:78vh;object-fit:cover;box-shadow:0 30px 60px -30px #000}
+.st figcaption{font-size:13px;color:var(--mute);font-style:italic;margin-top:10px}
+.st .tx{max-width:560px}
+.st.rev figure{order:2}
+.st.solo{grid-template-columns:minmax(0,1fr)}
+.st.solo .tx{max-width:720px}
+.big{font-family:"Cormorant Garamond",serif;font-size:clamp(34px,4.6vw,62px);line-height:1.08;margin:.1em 0 .45em;text-wrap:balance}
+.big i{color:var(--red)}
+.dlg p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(23px,2.4vw,30px);line-height:1.3;margin-bottom:.5em}
+.dlg p.n{font-family:"Source Serif 4",serif;font-style:normal;font-size:17px;color:#cfc5b8}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity 1.4s ease,transform 1.4s ease}.js .rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
+.st.solo[data-big]::after{content:none}
+@media(min-width:900px){.st.solo[data-big]::after{content:attr(data-big);position:absolute;right:calc(50% + 44px);top:clamp(40px,8vh,100px);max-width:calc(50% - 60px);text-align:right;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(56px,7vw,112px);line-height:.95;color:#2c2422;pointer-events:none;text-wrap:balance}}
+@media(min-width:900px){.route::before,.route .ink{left:50%}.st{padding-left:0}.st::before{left:calc(50% - 7px)}.st .where{left:calc(50% + 22px)}.st:not(.solo) .tx{padding-top:24px}.st.solo{padding-left:calc(50% + 40px)}.st.solo .where{left:calc(50% + 22px)}}
+@media(max-width:899px){.st{grid-template-columns:1fr;padding-top:56px;gap:22px}.st.rev figure{order:0}.st .where{position:relative;left:0;top:0;transform:none;order:-1;margin:0}.st::before{top:62px}}
+.letter{background:var(--paper);color:#2b231c;padding:clamp(26px,4vw,48px);transform:rotate(-1.2deg);box-shadow:0 30px 70px -30px #000;max-width:600px;font:400 18px/1.65 "Source Serif 4",serif}
+.letter .d{font-size:14px;color:#6b5d50;margin-bottom:1em}
+.letter .sal{font-family:"Parisienne",cursive;font-size:clamp(30px,3.4vw,40px);line-height:1.1;margin-bottom:.4em;color:#3a1d22}
+.letter .sig{font-family:"Parisienne",cursive;font-size:30px;text-align:right;margin:0;color:#3a1d22}
+.letter .cut{color:#8a7c6e}
+.letter.r{transform:rotate(1deg)}
+.letter img{width:100%;height:auto;display:block;margin:.6em 0 1em;filter:sepia(.4) contrast(1.05);mix-blend-mode:multiply}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<main class="route" id="route">
+  <div class="ink" id="ink" aria-hidden="true"></div>
+
+  <section class="st solo" data-big="Gare du Nord">
+    <p class="where">Gare du Nord <span>Abend</span></p>
+    <div class="tx rv">
+      <p class="big"><i>Ici Paris!</i></p>
+      <p>Der Conducteur hatte die Tür zu dem Abteil aufgerissen und nickte lächelnd herein. Freud blinzelte. Noch haftete ihm sein Traum an wie ein feiner Schleier. <span class="cut">[…]</span></p>
+      <p>Die Hallen des Gare du Nord nahmen ihn auf. Die hohen, gusseisernen Bögen des Daches ragten wie die Rippen eines ungeheuren Tieres über den Fahrgästen. <span class="cut">[…]</span> Ein Porteur löste sich aus dem Gedränge. Seine rote Mütze glühte im Abendlicht wie ein kleines, trotziges Feuer. <span class="cut">[…]</span></p>
+      <p>Freud reichte ihm das Geldstück. Es blitzte kurz im Restlicht des untergehenden Tages auf, ehe es in der rauen Hand verschwand – und mit ihm der letzte Schein der Sonne.</p>
+    </div>
+  </section>
+
+  <section class="st solo" data-big="Lettre à Martha">
+    <p class="where">Hôtel de la Paix, Impasse Royer-Collard <span>15. Oktober</span></p>
+    <div class="letter rv">
+      <p class="d">Donnerstag, 15. Okt. 1885</p>
+      <p class="sal">Mein herzigstes Liebchen,</p>
+      <p>da sitz ich nun nach einer lang und gut verschlafenen Nacht, häuslich etabliert, und weiß nicht, womit ich beginnen soll, Dir Mitteilung zu machen. <span class="cut">[…]</span> Ich wohne zwei Minuten vom Pantheon und vom Luxemburggarten im Quartier Latin <span class="cut">[…]</span> und 25 von der Salpêtrière. <span class="cut">[…]</span> Mir graut vor dem Gelde.</p>
+    </div>
+  </section>
+
+  <section class="st">
+    <p class="where">Jardin du Luxembourg</p>
+    <figure class="rv"><img src="img/luxembourg.jpg" alt="Albert Edelfelt: Jardin du Luxembourg" loading="lazy" data-sat="1"><figcaption>Albert Edelfelt, Jardin du Luxembourg, 1887</figcaption></figure>
+    <div class="tx rv">
+      <p>Das Kind hielt einen Reifen, den es offenbar eben noch getrieben hatte, und schien zwischen Bewegung und Stillstand gefangen – ein Zustand, der Freud nicht entging. Es war, als sei der Impuls noch im Körper, doch bereits durch eine äußere Autorität gebändigt. <span class="cut">[…]</span></p>
+      <p>Es war nichts Außergewöhnliches zu sehen, und doch lag in dieser alltäglichen Anordnung eine merkwürdige Dichte.</p>
+    </div>
+  </section>
+
+  <section class="st rev">
+    <p class="where">Quai des Grands-Augustins</p>
+    <figure class="rv"><img src="img/seine.jpg" alt="Johan Barthold Jongkind: Die Seine und Notre-Dame" loading="lazy" data-sat=".92"><figcaption>Johan Barthold Jongkind, La Seine et Notre-Dame de Paris, 1864</figcaption></figure>
+    <div class="tx rv">
+      <p>Eine Brise kam quer über den Fluss. Sie trug den Geruch von Wasser, Teer, nassem Holz, Pferdemist und jenem schwachen Rauch, der in Paris aus allen Öffnungen zu kommen schien, als atme die Stadt durch ihre Schornsteine und Keller zugleich. <span class="cut">[…]</span></p>
+      <p>Doch über dem westlichen Zug der Seine, in der Richtung, in die Freud gehen wollte, war das Blau schon weniger rein. Es war dort ein wenig blasser, wie verdünnt.</p>
+    </div>
+  </section>
+
+  <section class="st solo" data-big="Lire la ville">
+    <p class="where">Bei den Bouquinistes</p>
+    <div class="tx dlg rv">
+      <p>Regardez: chaque rue, chaque façade – ce sont des phrases. Et les gens … des annotations en marge.</p>
+      <p class="n">Er schloss den Band wieder.</p>
+      <p>Si l’on ne lit pas, on ne comprend rien.</p>
+      <p class="n">Freud sah ihn einen Moment an, dann nickte er langsam.</p>
+      <p>C’est … difficile, alors.</p>
+      <p>Très. Paris est un livre exigeant.</p>
+      <p class="n">Der Mauretanier hob den Blick zum Himmel, wo sich die herbstlichen Wolken langsam zusammenschoben.</p>
+      <p>Il va pleuvoir un peu aujourd’hui.</p>
+    </div>
+  </section>
+
+  <section class="st">
+    <p class="where">Notre-Dame</p>
+    <figure class="rv"><img src="img/notredame.jpg" alt="Jean-François Raffaëlli: Notre-Dame de Paris" loading="lazy" data-sat=".85"><figcaption>Jean-François Raffaëlli, Notre-Dame de Paris</figcaption></figure>
+    <div class="tx rv">
+      <p>Freud schüttelte seinen Regenschirm. Es hatte aufgehört zu schauern. Zwei Nonnen kamen ihm entgegen; ihre Gewänder waren von einem tiefen, matten Schwarz, das das Licht nicht zurückwarf, sondern es gleichsam in sich aufnahm. <span class="cut">[…]</span></p>
+      <p>Und dahinter die Kathedrale von Notre-Dame, deren Türme und Strebepfeiler sich in das helle Licht zeichneten wie eine ferne, unbewegliche Erinnerung. <span class="cut">[…]</span> Lire la ville.</p>
+      <p>In diesem Moment frischte der Wind auf.</p>
+    </div>
+  </section>
+
+  <section class="st rev">
+    <p class="where">Pont des Arts</p>
+    <figure class="rv"><img src="img/pontdesarts.jpg" alt="Jean Béraud: Ein windiger Tag auf dem Pont des Arts" loading="lazy" data-sat=".75"><figcaption>Jean Béraud, Un jour de vent sur le pont des Arts, um 1880</figcaption></figure>
+    <div class="tx rv">
+      <p>Freud bemerkte diese Gleichförmigkeit mit einem leisen Erstaunen. Es war, als hätte sich hier eine äußere Ordnung durchgesetzt, die das Individuelle nicht tilgte, aber doch in eine gemeinsame Form zwang.</p>
+      <p class="big" style="font-size:clamp(28px,3.4vw,44px)">Ganz anders die Frauen.</p>
+      <p>Sie bewegten sich nicht gegen diese Ordnung, sondern durch sie hindurch. Ihre Kleider nahmen den Wind auf, ließen ihn sichtbar werden, ohne sich ihm zu unterwerfen. <span class="cut">[…]</span> Es begann wieder zu tröpfeln.</p>
+    </div>
+  </section>
+
+  <section class="st">
+    <p class="where">Im neuen Paris</p>
+    <figure class="rv"><img src="img/caillebotte.jpg" alt="Gustave Caillebotte: Pariser Strasse, Regenwetter" loading="lazy" data-sat=".62"><figcaption>Gustave Caillebotte, Rue de Paris, temps de pluie, 1877</figcaption></figure>
+    <div class="tx rv">
+      <p>Die Häuser standen da wie kontrollierte Gedanken, sauber ausgerichtet, ohne Überschwang. <span class="cut">[…]</span></p>
+      <p>Freud zog seinen Mantel etwas enger um sich, obwohl es nicht kalt war.</p>
+      <p>Und während er weiterging, durch diese geordnete, glänzende Straße, empfand er deutlicher als zuvor, dass die moderne Stadt nicht nur neue Räume schuf, sondern auch neue Formen der Einsamkeit.</p>
+    </div>
+  </section>
+
+  <section class="st solo" data-big="La ligne pointillée">
+    <p class="where">Am Abend, ein Brief</p>
+    <div class="letter r rv">
+      <p class="d">Donnerstag, 15. Okt. 1885</p>
+      <p>Ich will Dir aus dem Buch den Plan des Zentrums der Stadt hinsetzen. <span class="cut">[…]</span></p>
+      <img src="img/plan_c.jpg" alt="Ausschnitt aus dem Nouveau Plan de Paris, 1885" loading="lazy">
+      <p>Die punktierte Linie zeigt den Weg, den ich gestern gemacht habe und den ich Dir morgen beschreiben will. <span class="cut">[…]</span> Aber es ist finster. Leb wohl, mein Schatz, und denk an mich, wie ich jetzt immer an Dich denken muß.</p>
+      <p class="sig">Dein Sigmund</p>
+    </div>
+    <div class="tx rv" style="margin-top:44px">
+      <p>Nach dem enttäuschenden ersten Besuch in der Salpêtrière standen die Chancen diesmal besser, Charcot persönlich begegnen zu können, der lebenden Legende, wie ihn die Kollegen aus Wien nannten, nicht ohne eine Beimischung von Skepsis.</p>
+      <p class="big"><i>Demain Charcot.</i></p>
+    </div>
+  </section>
+
+  <section class="st solo" data-big="Le mur">
+    <p class="where">Boulevard de l’Hôpital <span>kurz vor acht</span></p>
+    <div class="tx rv">
+      <p>Ein langer, von Pappeln gesäumter Abschnitt des Boulevard de l’Hôpital zog sich vor ihm hin, an dessen rechter Seite eine endlose Mauer verlief. <span class="cut">[…]</span> Vom Gelände der Salpêtrière her drang kein Laut. Nur einmal vernahm er aus der Ferne ein kaum verständliches Rufen – vielleicht die Stimme einer Pflegerin oder eines kranken Patienten, die über einen Hof scholl und gleich darauf wieder vom Nichts verschluckt wurde.</p>
+      <p class="big" style="font-size:clamp(28px,3.4vw,44px)">Er stand vor der gusseisernen Eingangstür und holte tief Luft.</p>
+    </div>
+  </section>
+
+  <section class="st">
+    <p class="where">Salpêtrière, die Säle</p>
+    <figure class="rv"><img src="img/visite.jpg" alt="Luis Jiménez Aranda: Visite im Krankensaal" loading="lazy" data-sat=".3"><figcaption>Luis Jiménez Aranda, Une salle d’hôpital pendant la visite du chef de service, 1889</figcaption></figure>
+    <div class="tx rv">
+      <p>Ich werde Ihnen zeigen die Klinik. Sie werden sehen: <i>ce n’est pas seulement un hôpital. C’est une ville.</i> <span class="cut">[…]</span></p>
+      <p>Freud sah die Elektroden, die Schale mit Wasser, den blanken Rand eines Instruments. Alles war sauber und folgsam; und doch lag in dieser Folgsamkeit etwas Gewaltsames. Der Nerv, dachte er, wurde hier nicht nur befragt. Man zwang ihn zu antworten.</p>
+    </div>
+  </section>
+
+  <section class="st rev">
+    <p class="where">Clinique photographique</p>
+    <figure class="rv"><img src="img/londe12.jpg" alt="Albert Londe: Hysterischer Anfall in zwölf Aufnahmen, 1885" loading="lazy" data-sat=".15"><figcaption>Albert Londe, Attaque d’hystérie chez l’homme, 1885</figcaption></figure>
+    <div class="tx rv">
+      <p>Als Londe Freud ansah, hatte Freud für einen unangenehmen Augenblick das Gefühl, nicht betrachtet, sondern scharfgestellt zu werden. <span class="cut">[…]</span></p>
+      <p><i>Pour une attitude, une image suffit quelquefois. Pour une attaque, jamais.</i> <span class="cut">[…]</span></p>
+      <p>Der Apparat mit den zwölf Objektiven stand stumm neben ihnen. Eben hatte Londe gesprochen; jetzt schien die Maschine zu schweigen, als wisse sie mehr als alle drei.</p>
+    </div>
+  </section>
+
+  <section class="st">
+    <p class="where">Das Amphitheater <span>Dienstag</span></p>
+    <figure class="rv"><img src="img/arc.jpg" alt="Paul Richer: Phase des contorsions, arc de cercle" loading="lazy" data-sat="0"><figcaption>Paul Richer, Études cliniques sur la grande hystérie, 1881</figcaption></figure>
+    <div class="tx rv">
+      <p>Halbkreisförmig stiegen die Sitzreihen im Saal empor wie in einem antiken Theater. <span class="cut">[…]</span> An der gekalkten Rückwand über dem Podium hing die große Kohlezeichnung von Paul Richer. <span class="cut">[…]</span> Darunter stand in kleiner Schrift <i>arc de cercle, Salp. 1878.</i> <span class="cut">[…]</span> wie eine Bühne, auf der ein bereits vorgezeichnetes Drama nun leibhaftig zur Aufführung gelangen sollte.</p>
+      <p>Jean-Martin Charcot trat mit ruhigen, festen Schritten ein.</p>
+      <p class="big"><i>Incipit tragoedia,</i> kam es Freud in den Sinn.</p>
+    </div>
+  </section>
+
+  <section class="st rev">
+    <p class="where">Blanche</p>
+    <figure class="rv"><img src="img/lecon.jpg" alt="André Brouillet: Une leçon clinique à la Salpêtrière" loading="lazy" data-sat="0"><figcaption>André Brouillet, Une leçon clinique à la Salpêtrière, 1887</figcaption></figure>
+    <div class="tx rv">
+      <p>Wie fühlen Sie sich heute?<br><i>Bien, Monsieur le Professeur.</i><br>Ihre Stimme war ruhig und klar. <span class="cut">[…]</span></p>
+      <p>Ein heller Ton erfüllte den Saal. <span class="cut">[…]</span> Ihr Blick erstarrte. Die Augen blieben geöffnet, doch sie sah weder Babinski noch Charcot an. <span class="cut">[…]</span> Unter den unteren Lidern sammelte sich Feuchtigkeit, bis eine Träne über ihre Wange lief, ohne dass sich ihr Gesicht veränderte.</p>
+      <p>Blanche hielt jede Lage fest, die er ihr gab.</p>
+    </div>
+  </section>
+
+  <section class="st solo" data-big="Une main">
+    <p class="where">Eine Hand aus Gips</p>
+    <div class="tx rv">
+      <p>Als der Abdruck Freud erreichte, überraschte ihn sein Gewicht. Der Gips war kühl und an den Fingerspitzen bereits von vielen Händen geglättet. <span class="cut">[…]</span> Die Genauigkeit machte den Gegenstand nicht lebendiger, sondern fremder.</p>
+      <p class="big">Es war eine Hand, der die Person abhanden&shy;gekommen war.</p>
+      <p>Freud sah auf seine Notizen. Dieselbe Faust hatte zuerst Zorn bedeutet und danach nichts bedeutet. Oder jedenfalls etwas anderes.</p>
+      <p>Er setzte hinter seinen letzten Satz einen Punkt.</p>
+    </div>
+  </section>
+</main>
+
+<style>
+.end{text-align:center;padding:clamp(80px,14vh,160px) max(6vw,18px) 60px;border-top:1px solid var(--pink)}
+.end h2{font-size:clamp(40px,6vw,76px)}
+.end .s{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;color:#cfc5b8;margin:.4em auto 2em}
+.end a.b{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid var(--red);text-decoration:none;font-size:16px}
+.end a.b:hover,.end a.b:focus-visible{background:var(--red);color:#fff}
+.end .fine{margin-top:4em;font-size:13px;color:var(--mute);max-width:62ch;margin-inline:auto}
+</style>
+<section class="end">
+  <h2 class="rv">Fortsetzung folgt.</h2>
+  <p class="s">Freuds Jahrhundertirrtum · Ein Roman von Jan Sneyd</p>
+  <a class="b" href="index.html">Zurück zur Startseite</a>
+  <p class="fine">Auszüge aus dem Romanmanuskript, Arbeitsstand 2026; Auslassungen sind mit […] markiert. Die Briefzitate folgen Freuds Briefen an Martha Bernays. Bilder: Nouveau Plan de Paris 1885 · Albert Edelfelt · Johan Barthold Jongkind · Jean-François Raffaëlli · Jean Béraud · Gustave Caillebotte · Luis Jiménez Aranda · Albert Londe · Paul Richer (Wellcome Collection, CC BY 4.0) · André Brouillet.</p>
+  <p class="fine" style="margin-top:1em">© 2026 Jan Sneyd</p>
+</section>
+
+<script>
+{
+const sats=document.querySelectorAll('img[data-sat]');
+sats.forEach(i=>{const s=parseFloat(i.dataset.sat);i.style.filter=`saturate(${s}) contrast(${1+(1-s)*.15}) brightness(${.92-(1-s)*.08})`});
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}},{threshold:.15});
+ els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('on'));
+const route=document.getElementById('route'),ink=document.getElementById('ink');
+const rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const upd=()=>{const r=route.getBoundingClientRect();const h=r.height;const p=rm?1:Math.min(1,Math.max(0,(innerHeight*.6-r.top)/h));ink.style.height=(p*h)+'px'};
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+}
+</script>
+</body>
+</html>
