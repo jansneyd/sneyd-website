@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freuds Jahrhundertirrtum</title>
+<meta name="description" content="Paris, Oktober 1885. Ein Roman von Jan Sneyd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* Fassung A «Tafeln»: Bildseite und Textseite wechseln wie im Buch. */
+:root{--bg:#0b0909;--ink:#e9e1d5;--dim:#9a9086}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+header{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;justify-content:space-between;gap:16px;padding:18px max(4vw,16px);font-size:14px;letter-spacing:.02em;background:linear-gradient(rgba(11,9,9,.75),rgba(11,9,9,0))}
+header a{text-decoration:none;padding:6px 0}
+header a:hover,header a:focus-visible{text-decoration:underline}
+.plate{position:relative;height:100svh;min-height:420px;margin:0;overflow:hidden;background:#000}
+.plate img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.05);opacity:0;transition:opacity 1.6s ease,transform 6s ease-out}
+.plate.fit{background:var(--bg);padding:9svh max(5vw,16px)}
+.plate.fit img{object-fit:contain}
+.plate.in img{opacity:1;transform:none}
+.plate figcaption{position:absolute;left:max(4vw,16px);right:max(4vw,16px);bottom:18px;font-size:13px;color:var(--dim);text-shadow:0 1px 6px #000}
+.hero .title{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:0 16px;background:linear-gradient(rgba(11,9,9,.25),rgba(11,9,9,.7))}
+.hero p{margin:0;font-size:15px;letter-spacing:.04em}
+h1{margin:.25em 0 .2em;font:500 clamp(40px,8vw,92px)/1.02 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+.page{min-height:100svh;display:grid;place-content:center;justify-items:center;gap:36px;padding:14svh max(7vw,20px);text-align:center}
+.page p{margin:0;max-width:22em;font:400 clamp(24px,3.4vw,38px)/1.28 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+.page>*{opacity:0;transform:translateY(14px);transition:opacity 1.2s ease .15s,transform 1.2s ease .15s}
+.page.in>*{opacity:1;transform:none}
+.ear{width:44px;height:132px;color:var(--dim)}
+.more{font-size:16px;letter-spacing:.02em}
+footer{padding:64px max(7vw,20px) 48px;color:var(--dim);font-size:14px;max-width:60em;margin:0 auto}
+footer h2{font:500 22px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--ink);margin:0 0 12px}
+footer ul{list-style:none;margin:0 0 28px;padding:0;columns:2 260px;column-gap:40px}
+footer li{break-inside:avoid;margin:0 0 6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.plate img,.page>*{opacity:1;transform:none}}
+.nojs .plate img,.nojs .page>*{opacity:1;transform:none}
+</style>
+</head>
+<body class="nojs">
+<header><a href="/">Freuds Jahrhundertirrtum</a><a href="leseprobe">Leseprobe</a></header>
+
+<figure class="plate hero">
+  <img src="img/pluie.jpg" alt="Regen auf einem Pariser Boulevard, Gemälde von Jean Béraud">
+  <div class="title"><p>Paris, Oktober 1885</p><h1>Freuds Jahrhundert&shy;irrtum</h1><p>Ein Roman</p></div>
+</figure>
+
+<section class="page"><span class="ear" data-ear></span>
+  <p>Sigmund Freud ist neunundzwanzig, verlobt und fast ohne Geld. Er kommt mit dem Nachtzug aus Wien, im Koffer Bücher und ein Empfehlungsschreiben.</p></section>
+
+<figure class="plate"><img src="img/caillebotte.jpg" alt="Pariser Strasse bei Regen, Gemälde von Gustave Caillebotte" loading="lazy">
+  <figcaption>Gustave Caillebotte, Rue de Paris, temps de pluie, 1877</figcaption></figure>
+
+<section class="page"><span class="ear" data-ear></span>
+  <p>In der Salpêtrière leben mehrere tausend Frauen. Dienstags führt Professor Charcot einige von ihnen vor.</p></section>
+
+<figure class="plate"><img src="img/lecon.jpg" alt="Charcot zeigt im Hörsaal eine Patientin, Gemälde von André Brouillet" loading="lazy">
+  <figcaption>André Brouillet, Une leçon clinique à la Salpêtrière, 1887</figcaption></figure>
+
+<section class="page"><span class="ear" data-ear></span>
+  <p>Albert Londe fotografiert den Anfall in zwölf Aufnahmen. Paul Richer zeichnet ihn in Perioden und gibt jeder Haltung einen Namen.</p></section>
+
+<figure class="plate fit"><img src="img/londe12.jpg" alt="Zwölf Aufnahmen eines Anfalls, Fotografie von Albert Londe" loading="lazy">
+  <figcaption>Albert Londe, Salpêtrière, 1885</figcaption></figure>
+<figure class="plate fit"><img src="img/richer.jpg" alt="Schema des grossen Anfalls, Zeichnungen von Paul Richer" loading="lazy">
+  <figcaption>Paul Richer, Études cliniques sur la grande hystérie</figcaption></figure>
+
+<section class="page"><span class="ear" data-ear></span>
+  <p>Charcot findet dieselben Haltungen auf alten Stichen wieder, bei Besessenen und bei Heiligen.</p></section>
+
+<figure class="plate fit"><img src="img/callot.jpg" alt="Exorzismus, Stich von Jacques Callot" loading="lazy">
+  <figcaption>Jacques Callot, 17. Jahrhundert</figcaption></figure>
+
+<section class="page"><span class="ear" data-ear></span>
+  <p>Im Februar 1886 reist Freud ab. Im Gepäck hat er Charcots Vorlesungen, die er übersetzen wird.</p></section>
+
+<figure class="plate"><img src="img/vangogh.jpg" alt="Blick über Paris vom Montmartre, Gemälde von Vincent van Gogh" loading="lazy">
+  <figcaption>Vincent van Gogh, Vue de Paris depuis Montmartre, 1886</figcaption></figure>
+
+<section class="page"><span class="ear" data-ear="dark"></span>
+  <p>Vierzig Jahre später fährt ein Zug nach Innsbruck.</p>
+  <a class="more" href="leseprobe">Leseprobe: Der Weg zur Salpêtrière</a></section>
+
+<footer>
+  <h2>Bilder</h2>
+  <ul>
+    <li>Jean Béraud, Le boulevard Poissonnière sous la pluie, um 1880</li>
+    <li>Gustave Caillebotte, Rue de Paris, temps de pluie, 1877</li>
+    <li>André Brouillet, Une leçon clinique à la Salpêtrière, 1887</li>
+    <li>Albert Londe, Salpêtrière, 1885</li>
+    <li>Paul Richer, Études cliniques sur la grande hystérie. Wellcome Collection, CC BY 4.0</li>
+    <li>Jacques Callot</li>
+    <li>Vincent van Gogh, Vue de Paris depuis Montmartre, 1886</li>
+  </ul>
+  <p>Freuds Jahrhundertirrtum. Ein Roman von Jan Sneyd, Bern. In Arbeit.</p>
+  <p>© 2026 Jan Sneyd · Diese Website setzt keine Cookies und speichert keine Daten. Die Schriften werden über Google Fonts geladen.</p>
+</footer>
+
+<script>
+(function(){
+  document.body.classList.remove('nojs');
+  function ear(dark){
+    var s='<svg viewBox="0 0 80 240" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" aria-hidden="true"><path d="M40 240C40 200 38 170 40 60"/><ellipse cx="40" cy="50" rx="4.2" ry="9"/><path d="M40 41V6"/>';
+    for(var i=0;i<10;i++){
+      var y=178-i*13.5, d=i%2?1:-1, cx=40+d*7;
+      if(dark&&i===6){ s+='<ellipse cx="'+(cx+d*5)+'" cy="'+(y-5)+'" rx="3.3" ry="15" transform="rotate('+(d*30)+' '+(cx+d*5)+' '+(y-5)+')" fill="currentColor"/>'; continue; }
+      s+='<ellipse cx="'+cx+'" cy="'+y+'" rx="4.4" ry="9" transform="rotate('+(d*16)+' '+cx+' '+y+')"/><path d="M'+(cx+d*2.5)+' '+(y-8)+'L'+(cx+d*13)+' '+(y-52)+'"/>';
+    }
+    return s+'</svg>';
+  }
+  document.querySelectorAll('[data-ear]').forEach(function(e){ e.innerHTML=ear(e.getAttribute('data-ear')==='dark'); });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting) x.target.classList.add('in'); }); },{threshold:.25});
+  document.querySelectorAll('.plate,.page').forEach(function(e){ io.observe(e); });
+})();
+</script>
+</body>
+</html>
